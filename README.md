@@ -10,13 +10,6 @@ It is built as a standalone command so you can install it once and run it inside
 any Git project.
 
 ## Demo
-
-**IBM Bob hackathon demo:** [Watch on Tella](https://www.tella.tv/video/codemap-understand-code-git-changes-297a):
-Bob-powered change impact analysis and flow explanations in codemap.
-Evidence of IBM Bob usage is in [`bob_sessions/`](bob_sessions/README.md).
-
-Original codemap demo:
-
 https://github.com/user-attachments/assets/25099ef8-ec31-4a5c-b66c-78af5728a183
 
 [Watch the demo video](./assets/final-code-map.mov).
